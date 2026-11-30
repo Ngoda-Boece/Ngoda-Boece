@@ -10,7 +10,7 @@
 </p>
 
 <p align="center"><i>I build things where data meets real people, then I measure whether they actually work.</i><br>
-<b>Agentic AI & data</b> · I build AI agents, and I build <i>with</i> AI agents · <a href="https://ngoda-boece.pages.dev/">19 projects on my website</a></p>
+<b>Agentic AI & data</b> · I build AI agents, and I build <i>with</i> AI agents · <a href="https://ngoda-boece.pages.dev/">21 projects on my website</a></p>
 
 ---
 
@@ -22,7 +22,7 @@
 
 <a href="https://github.com/Ngoda-Boece/aivancity-hub"><img src="./assets/card-aivancity-hub.svg" alt="Aivancity Hub: the unofficial aivancity student portal" width="100%"></a>
 
-<sub>All 19 projects (agent runtime, multi-agent quant lab, local AI agent, automated QA, 3D short films driven by an agent…): <a href="https://ngoda-boece.pages.dev/projets/">ngoda-boece.pages.dev/projets</a> · English summary: <a href="https://ngoda-boece.pages.dev/en/">ngoda-boece.pages.dev/en</a></sub><br>
+<sub>All 21 projects (agent runtime, multi-agent quant lab, local AI agent, automated QA, 3D short films driven by an agent…): <a href="https://ngoda-boece.pages.dev/projets/">ngoda-boece.pages.dev/projets</a> · English summary: <a href="https://ngoda-boece.pages.dev/en/">ngoda-boece.pages.dev/en</a></sub><br>
 <sub>Aivancity Hub was started with <a href="https://github.com/assim-ben-ahmed">@assim-ben-ahmed</a> at the aivancity 2025 hackathon.</sub>
 
 ---
