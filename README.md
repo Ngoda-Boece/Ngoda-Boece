@@ -10,7 +10,7 @@
 </p>
 
 <p align="center"><i>I build things where data meets real people, then I measure whether they actually work.</i><br>
-<b>Agentic AI & data</b> · I build AI agents, and I build <i>with</i> AI agents · <a href="https://ngoda-boece.pages.dev/">14 projects on my website</a></p>
+<b>Agentic AI & data</b> · I build AI agents, and I build <i>with</i> AI agents · <a href="https://ngoda-boece.pages.dev/">19 projects on my website</a></p>
 
 ---
 
@@ -22,7 +22,7 @@
 
 <a href="https://github.com/Ngoda-Boece/aivancity-hub"><img src="./assets/card-aivancity-hub.svg" alt="Aivancity Hub: the unofficial aivancity student portal" width="100%"></a>
 
-<sub>All 14 projects (multi-agent quant lab, local AI agent, automated QA, 3D short films driven by an agent…): <a href="https://ngoda-boece.pages.dev/projets/">ngoda-boece.pages.dev/projets</a> · English summary: <a href="https://ngoda-boece.pages.dev/en/">ngoda-boece.pages.dev/en</a></sub><br>
+<sub>All 19 projects (agent runtime, multi-agent quant lab, local AI agent, automated QA, 3D short films driven by an agent…): <a href="https://ngoda-boece.pages.dev/projets/">ngoda-boece.pages.dev/projets</a> · English summary: <a href="https://ngoda-boece.pages.dev/en/">ngoda-boece.pages.dev/en</a></sub><br>
 <sub>Aivancity Hub was started with <a href="https://github.com/assim-ben-ahmed">@assim-ben-ahmed</a> at the aivancity 2025 hackathon.</sub>
 
 ---
@@ -33,7 +33,7 @@
 agents:    [LangGraph, Ollama, MCP (BlenderMCP), Claude Code, tool permissions]
 data:      [Python, SQL, finance]
 ai:        [Claude API, Mistral, Transformers.js, local LLMs (Qwen)]
-build:     [TypeScript, React, Next.js, Node.js, Express]
+build:     [TypeScript, React, Next.js, Node.js, Express, FastAPI, Cloudflare Workers]
 storage:   [Supabase / Postgres, row-level security]
 quality:   [Vitest, Playwright, evaluation corpora]
 interests: [agentic AI, quant finance, privacy, AI that runs on your own laptop]
@@ -43,6 +43,7 @@ interests: [agentic AI, quant finance, privacy, AI that runs on your own laptop]
 
 ```diff
 + AQRS: 10 agents orchestrated with LangGraph in 13 steps. The LLMs never compute a single number.
++ Relaygent: a client hands their AI-built project to a pro. Keys and customer data are stripped server-side first (58 tests).
 + Cloakly ships 2 AI models that run 100% in the browser. Your data never leaves the tab.
 + Wize stores nothing it can't explain: every table is locked down with row-level security.
 ! Downloaded a 17 GB model (Qwen 27B) to run locally. Said "Hi". Waited 90 minutes for the reply.
