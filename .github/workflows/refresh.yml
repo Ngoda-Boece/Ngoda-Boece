@@ -1,0 +1,43 @@
+name: Refresh profile
+
+on:
+  schedule:
+    - cron: '17 5 * * *'   # every day, 05:17 UTC
+  push:
+    branches: [main]
+    paths: ['src/**', 'test/**', 'fonts/**', 'package*.json', '.github/workflows/refresh.yml']
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: refresh-profile
+  cancel-in-progress: false
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+      - run: npm ci
+      - run: npm run typecheck
+      - name: Build from live data
+        run: npm run build
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+      - run: npm test
+      - name: Commit if anything changed
+        if: github.event_name != 'pull_request' && github.ref == 'refs/heads/main'
+        run: |
+          git config user.name 'profile-bot'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add -A README.md README.fr.md assets data
+          git diff --cached --quiet && { echo "No change"; exit 0; }
+          git commit -m "Refresh profile from live data"
+          git push
