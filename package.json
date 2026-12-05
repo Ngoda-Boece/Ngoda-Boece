@@ -1,0 +1,34 @@
+{
+  "name": "ngoda-boece-profile",
+  "version": "2.0.0",
+  "description": "GitHub profile, generated: HarfBuzz-measured SVGs, subset fonts, daily live data.",
+  "directories": {
+    "test": "test"
+  },
+  "scripts": {
+    "build": "node src/build.ts",
+    "build:offline": "node src/build.ts --offline",
+    "test": "node --test \"test/**/*.test.ts\"",
+    "typecheck": "tsc --noEmit"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Ngoda-Boece/Ngoda-Boece.git"
+  },
+  "license": "MIT",
+  "bugs": {
+    "url": "https://github.com/Ngoda-Boece/Ngoda-Boece/issues"
+  },
+  "homepage": "https://github.com/Ngoda-Boece/Ngoda-Boece#readme",
+  "devDependencies": {
+    "@types/node": "^22.20.7",
+    "harfbuzzjs": "^1.6.4",
+    "subset-font": "^2.10.0",
+    "typescript": "^5.9.3"
+  },
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=22.18"
+  }
+}

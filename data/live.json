@@ -1,0 +1,50 @@
+{
+  "pushed": [
+    {
+      "name": "blackbox",
+      "pushedAt": "2026-12-05T22:23:11Z",
+      "language": "Python"
+    },
+    {
+      "name": "phantom",
+      "pushedAt": "2026-12-05T22:23:07Z",
+      "language": "Python"
+    },
+    {
+      "name": "mirror",
+      "pushedAt": "2026-12-05T22:23:04Z",
+      "language": "Python"
+    },
+    {
+      "name": "aqrs",
+      "pushedAt": "2026-12-05T22:23:00Z",
+      "language": "HTML"
+    },
+    {
+      "name": "velocite",
+      "pushedAt": "2026-12-05T22:01:24Z",
+      "language": "Python"
+    },
+    {
+      "name": "aivancity-hub",
+      "pushedAt": "2026-12-04T06:04:24Z",
+      "language": "JavaScript"
+    },
+    {
+      "name": "claude-recapped",
+      "pushedAt": "2026-12-03T12:26:20Z",
+      "language": "JavaScript"
+    },
+    {
+      "name": "Arbitre",
+      "pushedAt": "2026-11-05T20:21:05Z",
+      "language": "Python"
+    },
+    {
+      "name": "wize",
+      "pushedAt": "2026-11-05T20:20:59Z",
+      "language": "TypeScript"
+    }
+  ],
+  "npmMonth": 330
+}
