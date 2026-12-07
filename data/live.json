@@ -1,50 +1,50 @@
 {
   "pushed": [
     {
-      "name": "blackbox",
-      "pushedAt": "2026-12-05T22:23:11Z",
-      "language": "Python"
-    },
-    {
-      "name": "phantom",
-      "pushedAt": "2026-12-05T22:23:07Z",
-      "language": "Python"
+      "name": "cloakly",
+      "pushedAt": "2026-12-06T16:08:48Z",
+      "language": "TypeScript"
     },
     {
       "name": "mirror",
-      "pushedAt": "2026-12-05T22:23:04Z",
-      "language": "Python"
-    },
-    {
-      "name": "aqrs",
-      "pushedAt": "2026-12-05T22:23:00Z",
-      "language": "HTML"
-    },
-    {
-      "name": "velocite",
-      "pushedAt": "2026-12-05T22:01:24Z",
+      "pushedAt": "2026-12-06T16:08:01Z",
       "language": "Python"
     },
     {
       "name": "aivancity-hub",
-      "pushedAt": "2026-12-04T06:04:24Z",
+      "pushedAt": "2026-12-06T13:46:20Z",
       "language": "JavaScript"
     },
     {
-      "name": "claude-recapped",
-      "pushedAt": "2026-12-03T12:26:20Z",
-      "language": "JavaScript"
-    },
-    {
-      "name": "Arbitre",
-      "pushedAt": "2026-11-05T20:21:05Z",
+      "name": "velocite",
+      "pushedAt": "2026-12-06T12:44:35Z",
       "language": "Python"
     },
     {
+      "name": "claude-recapped",
+      "pushedAt": "2026-12-06T01:22:42Z",
+      "language": "JavaScript"
+    },
+    {
       "name": "wize",
-      "pushedAt": "2026-11-05T20:20:59Z",
+      "pushedAt": "2026-12-06T01:21:39Z",
       "language": "TypeScript"
+    },
+    {
+      "name": "phantom",
+      "pushedAt": "2026-12-05T23:33:39Z",
+      "language": "Python"
+    },
+    {
+      "name": "blackbox",
+      "pushedAt": "2026-12-05T23:32:33Z",
+      "language": "Python"
+    },
+    {
+      "name": "aqrs",
+      "pushedAt": "2026-12-05T23:31:29Z",
+      "language": "Python"
     }
   ],
-  "npmMonth": 330
+  "npmMonth": 375
 }
