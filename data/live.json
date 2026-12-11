@@ -1,6 +1,21 @@
 {
   "pushed": [
     {
+      "name": "aivancity-hub",
+      "pushedAt": "2026-12-11T16:17:48Z",
+      "language": "JavaScript"
+    },
+    {
+      "name": "wize",
+      "pushedAt": "2026-12-10T11:38:06Z",
+      "language": "TypeScript"
+    },
+    {
+      "name": "claude-recapped",
+      "pushedAt": "2026-12-10T11:37:20Z",
+      "language": "JavaScript"
+    },
+    {
       "name": "cloakly",
       "pushedAt": "2026-12-06T16:08:48Z",
       "language": "TypeScript"
@@ -11,24 +26,9 @@
       "language": "Python"
     },
     {
-      "name": "aivancity-hub",
-      "pushedAt": "2026-12-06T13:46:20Z",
-      "language": "JavaScript"
-    },
-    {
       "name": "velocite",
       "pushedAt": "2026-12-06T12:44:35Z",
       "language": "Python"
-    },
-    {
-      "name": "claude-recapped",
-      "pushedAt": "2026-12-06T01:22:42Z",
-      "language": "JavaScript"
-    },
-    {
-      "name": "wize",
-      "pushedAt": "2026-12-06T01:21:39Z",
-      "language": "TypeScript"
     },
     {
       "name": "phantom",
@@ -46,5 +46,5 @@
       "language": "Python"
     }
   ],
-  "npmMonth": 383
+  "npmMonth": 395
 }

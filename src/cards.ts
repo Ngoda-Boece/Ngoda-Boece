@@ -80,7 +80,10 @@ export async function now(mode: Mode, lang: Lang, pushed: Pushed[]): Promise<str
   const colW = (W - 128) / 4;
   for (const [i, p] of pushed.slice(0, 4).entries()) {
     const x = 64 + i * colW;
-    await svg.text(x, 124, p.name, italic(30, 500), { maxWidth: colW - 24, delay: 120 + i * 70 });
+    // Repository names come from live data: step the size down until the name fits.
+    let size = 30;
+    while (size > 20 && (await measure(p.name, italic(size, 500))) > colW - 24) size -= 2;
+    await svg.text(x, 124, p.name, italic(size, 500), { maxWidth: colW - 24, delay: 120 + i * 70 });
     await svg.text(x, 156, fmtDate(p.pushedAt, lang), body(14.5), { fill: t.muted, delay: 160 + i * 70 });
   }
   const note =
