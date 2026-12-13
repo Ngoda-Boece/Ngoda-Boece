@@ -30,7 +30,7 @@
 
 ## Right now
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="./assets/now-dark.svg"><img src="./assets/now-light.svg" alt="Latest public pushes: aivancity-hub, wize, claude-recapped, cloakly" width="100%"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="./assets/now-dark.svg"><img src="./assets/now-light.svg" alt="Latest public pushes: claude-recapped, cloakly, wize, velocite" width="100%"></picture>
 
 **Tools I reach for:** Python · TypeScript · LangGraph · Playwright · FastAPI · Next.js · Cloudflare Workers · Supabase/Postgres · Ollama and local LLMs · Claude API · pytest/Vitest
 
