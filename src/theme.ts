@@ -1,4 +1,4 @@
-// "Salon de nuit": the palette of ngoda-boece.pages.dev (see DESIGN.md of the site, §3).
+// "Salon de nuit": the palette of ngodaboece.com (see DESIGN.md of the site, §3).
 import { oklch } from './color.ts';
 
 export type Mode = 'dark' | 'light';

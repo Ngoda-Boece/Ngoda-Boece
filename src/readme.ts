@@ -1,7 +1,7 @@
 // README.md (English) and README.fr.md, generated from content.ts.
 import { work, type Lang } from './content.ts';
 
-const SITE = 'https://ngoda-boece.pages.dev';
+const SITE = 'https://ngodaboece.com';
 const LINKEDIN = 'https://www.linkedin.com/in/ngoda-boece/';
 
 const pic = (base: string, alt: string, lang: Lang) => {
