@@ -1,50 +1,55 @@
 {
   "pushed": [
     {
-      "name": "claude-recapped",
-      "pushedAt": "2026-12-13T10:10:38Z",
-      "language": "JavaScript"
-    },
-    {
-      "name": "cloakly",
-      "pushedAt": "2026-12-13T10:09:46Z",
+      "name": "wize",
+      "pushedAt": "2026-12-23T07:34:54Z",
       "language": "TypeScript"
     },
     {
-      "name": "wize",
-      "pushedAt": "2026-12-13T10:09:02Z",
+      "name": "aqrs",
+      "pushedAt": "2026-12-23T07:34:46Z",
+      "language": "Python"
+    },
+    {
+      "name": "cloakly",
+      "pushedAt": "2026-12-23T07:34:39Z",
       "language": "TypeScript"
     },
     {
       "name": "velocite",
-      "pushedAt": "2026-12-13T05:12:55Z",
-      "language": "Python"
-    },
-    {
-      "name": "aivancity-hub",
-      "pushedAt": "2026-12-11T22:06:06Z",
-      "language": "JavaScript"
-    },
-    {
-      "name": "mirror",
-      "pushedAt": "2026-12-06T16:08:01Z",
+      "pushedAt": "2026-12-23T00:42:25Z",
       "language": "Python"
     },
     {
       "name": "phantom",
-      "pushedAt": "2026-12-05T23:33:39Z",
+      "pushedAt": "2026-12-23T00:41:58Z",
       "language": "Python"
+    },
+    {
+      "name": "mirror",
+      "pushedAt": "2026-12-23T00:41:50Z",
+      "language": "Python"
+    },
+    {
+      "name": "claude-recapped",
+      "pushedAt": "2026-12-23T00:41:17Z",
+      "language": "JavaScript"
     },
     {
       "name": "blackbox",
-      "pushedAt": "2026-12-05T23:32:33Z",
+      "pushedAt": "2026-12-23T00:41:09Z",
       "language": "Python"
     },
     {
-      "name": "aqrs",
-      "pushedAt": "2026-12-05T23:31:29Z",
+      "name": "Arbitre",
+      "pushedAt": "2026-12-23T00:41:02Z",
       "language": "Python"
+    },
+    {
+      "name": "aivancity-hub",
+      "pushedAt": "2026-12-23T00:40:44Z",
+      "language": "JavaScript"
     }
   ],
-  "npmMonth": 673
+  "npmMonth": 676
 }

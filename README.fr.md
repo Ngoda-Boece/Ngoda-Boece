@@ -30,7 +30,7 @@
 
 ## En ce moment
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="./assets/now-dark-fr.svg"><img src="./assets/now-light-fr.svg" alt="Derniers dépôts publics : claude-recapped, cloakly, wize, velocite" width="100%"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="./assets/now-dark-fr.svg"><img src="./assets/now-light-fr.svg" alt="Derniers dépôts publics : wize, aqrs, cloakly, velocite" width="100%"></picture>
 
 **Mes outils :** Python · TypeScript · LangGraph · Playwright · FastAPI · Next.js · Cloudflare Workers · Supabase/Postgres · Ollama et LLM locaux · API Claude · pytest/Vitest
 
