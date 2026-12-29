@@ -1,6 +1,11 @@
 {
   "pushed": [
     {
+      "name": "aivancity-hub",
+      "pushedAt": "2026-12-29T13:13:42Z",
+      "language": "JavaScript"
+    },
+    {
       "name": "wize",
       "pushedAt": "2026-12-23T07:34:54Z",
       "language": "TypeScript"
@@ -44,12 +49,7 @@
       "name": "Arbitre",
       "pushedAt": "2026-12-23T00:41:02Z",
       "language": "Python"
-    },
-    {
-      "name": "aivancity-hub",
-      "pushedAt": "2026-12-23T00:40:44Z",
-      "language": "JavaScript"
     }
   ],
-  "npmMonth": 700
+  "npmMonth": 705
 }
